@@ -1,0 +1,2 @@
+Welcome to the RAIDER-MD wiki!
+Raider-md is WhatsApp bot specialized in several tasks or multitasks in whatsapp.The wabot was developed by Unruly😈 Andy. For more info you can contact +254798214068 or follow @rong_code0 on Instagram🤳. 
